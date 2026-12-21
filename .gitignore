@@ -1,0 +1,14 @@
+@"
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+stroke.csv
+healthcare-dataset-stroke-data.csv
+model.pkl
+model_results.csv
+"@ | Set-Content .gitignore
+stroke.csv
+model.pkl
+model_results.csv
